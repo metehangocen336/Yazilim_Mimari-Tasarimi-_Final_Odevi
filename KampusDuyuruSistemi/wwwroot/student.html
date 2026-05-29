@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Öğrenci Paneli — Bakırçay Üniversitesi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-content">
+            <div class="logo-wrapper">
+                <img src="logo.png" alt="Bakırçay Üniversitesi" class="logo-img">
+                <div>
+                    <h1>Bakırçay Üniversitesi</h1>
+                    <p>Kampüs Duyuru Sistemi — Öğrenci Paneli</p>
+                </div>
+            </div>
+            <div class="header-right">
+                <span id="userName"></span>
+                <button class="btn-logout" onclick="logout()">Çıkış Yap</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <div class="tab-bar">
+            <button class="tab active" onclick="showTab('bildirim')">Bildirimler</button>
+            <button class="tab" onclick="showTab('duyurular')">Tüm Duyurular</button>
+        </div>
+
+        <section id="tab-bildirim" class="card">
+            <h2>Son Bildirim</h2>
+            <div id="lastNotification">
+                <p class="empty">Yükleniyor...</p>
+            </div>
+        </section>
+
+        <section id="tab-duyurular" class="card hidden">
+            <h2>Öğrencilere İletilen Tüm Duyurular</h2>
+            <div id="announcementList">
+                <p class="empty">Yükleniyor...</p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="auth.js"></script>
+    <script src="student.js"></script>
+
+</body>
+
+</html>

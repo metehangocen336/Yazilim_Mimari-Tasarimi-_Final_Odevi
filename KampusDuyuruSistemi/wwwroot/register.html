@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kayıt Ol — Bakırçay Üniversitesi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="auth-page">
+
+    <div class="auth-container">
+        <div class="auth-logo">
+            <img src="logo.png" alt="Bakırçay Üniversitesi" class="auth-logo-img">
+            <h1>Bakırçay Üniversitesi</h1>
+            <p>Kampüs Duyuru Sistemi</p>
+        </div>
+
+        <div class="auth-card">
+            <h2>Kayıt Ol</h2>
+
+            <div class="form-group">
+                <label>Ad Soyad</label>
+                <input type="text" id="name" placeholder="Adınızı ve soyadınızı girin">
+            </div>
+
+            <div class="form-group">
+                <label>Kullanıcı Türü</label>
+                <select id="role">
+                    <option value="student">Öğrenci</option>
+                    <option value="teacher">Öğretmen</option>
+                    <option value="admin">Yönetici</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>E-posta</label>
+                <input type="email" id="email" placeholder="ornek@bakircay.edu.tr">
+            </div>
+
+            <div class="form-group">
+                <label>Şifre</label>
+                <input type="password" id="password" placeholder="Şifrenizi girin">
+            </div>
+
+            <div id="errorMsg" class="error-msg hidden"></div>
+            <div id="successMsg" class="success-msg hidden"></div>
+
+            <button onclick="register()">Kayıt Ol</button>
+
+            <div class="auth-link">
+                Zaten hesabınız var mı?
+                <a href="login.html">Giriş Yap</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+    <script>
+        async function register() {
+            const name = document.getElementById('name').value.trim();
+            const role = document.getElementById('role').value;
+            const email = document.getElementById('email').value.trim();
+            const password = document.getElementById('password').value.trim();
+            const errorMsg = document.getElementById('errorMsg');
+            const successMsg = document.getElementById('successMsg');
+
+            errorMsg.classList.add('hidden');
+            successMsg.classList.add('hidden');
+
+            if (!name || !email || !password) {
+                errorMsg.textContent = 'Lütfen tüm alanları doldurun.';
+                errorMsg.classList.remove('hidden');
+                return;
+            }
+
+            try {
+                const res = await fetch('/api/auth/register', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ name, email, password, role })
+                });
+
+                const data = await res.json();
+
+                if (!res.ok) {
+                    errorMsg.textContent = data.message || 'Kayıt başarısız.';
+                    errorMsg.classList.remove('hidden');
+                    return;
+                }
+
+                successMsg.textContent = 'Kayıt başarıyla tamamlandı! Giriş sayfasına yönlendiriliyorsunuz...';
+                successMsg.classList.remove('hidden');
+
+                setTimeout(() => {
+                    window.location.href = 'login.html';
+                }, 2000);
+
+            } catch (e) {
+                errorMsg.textContent = 'Sunucuya bağlanılamadı.';
+                errorMsg.classList.remove('hidden');
+            }
+        }
+    </script>
+
+</body>
+
+</html>

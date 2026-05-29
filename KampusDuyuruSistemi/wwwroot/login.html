@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giriş — Bakırçay Üniversitesi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="auth-page">
+
+    <div class="auth-container">
+        <div class="auth-logo">
+            <img src="logo.png" alt="Bakırçay Üniversitesi" class="auth-logo-img">
+            <h1>Bakırçay Üniversitesi</h1>
+            <p>Kampüs Duyuru Sistemi</p>
+        </div>
+
+        <div class="auth-card">
+            <h2>Giriş Yap</h2>
+
+            <div class="form-group">
+                <label>E-posta</label>
+                <input type="email" id="email" placeholder="ornek@bakircay.edu.tr">
+            </div>
+
+            <div class="form-group">
+                <label>Şifre</label>
+                <input type="password" id="password" placeholder="Şifrenizi girin">
+            </div>
+
+            <div id="errorMsg" class="error-msg hidden"></div>
+
+            <button onclick="login()">Giriş Yap</button>
+
+            <div class="auth-link">
+                Hesabınız yok mu?
+                <a href="register.html">Kayıt Ol</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+    <script>
+        if (localStorage.getItem('token')) {
+            const role = localStorage.getItem('role');
+            redirectByRole(role);
+        }
+
+        async function login() {
+            const email = document.getElementById('email').value.trim();
+            const password = document.getElementById('password').value.trim();
+            const errorMsg = document.getElementById('errorMsg');
+
+            errorMsg.classList.add('hidden');
+
+            if (!email || !password) {
+                showError('Lütfen tüm alanları doldurun.');
+                return;
+            }
+
+            try {
+                const res = await fetch('/api/auth/login', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ email, password })
+                });
+
+                const data = await res.json();
+
+                if (!res.ok) {
+                    showError(data.message || 'Giriş başarısız.');
+                    return;
+                }
+
+                localStorage.setItem('token', data.token);
+                localStorage.setItem('role', data.role);
+                localStorage.setItem('name', data.name);
+                localStorage.setItem('email', data.email);
+                localStorage.setItem('id', data.id);
+
+                redirectByRole(data.role);
+
+            } catch (e) {
+                showError('Sunucuya bağlanılamadı.');
+            }
+        }
+
+        function showError(msg) {
+            const errorMsg = document.getElementById('errorMsg');
+            errorMsg.textContent = msg;
+            errorMsg.classList.remove('hidden');
+        }
+    </script>
+
+</body>
+
+</html>
