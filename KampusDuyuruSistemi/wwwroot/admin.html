@@ -54,13 +54,24 @@
                 <textarea id="content" placeholder="Duyuru içeriğini girin..."></textarea>
             </div>
             <div class="form-group">
-                <label>Hedef Kitle</label>
-                <div class="checkbox-group">
-                    <label class="checkbox-label">
-                        <input type="checkbox" id="targetStudent" checked> Öğrenciler
+    <label>Hedef Kitle</label>
+    <div class="checkbox-group">
+        <label class="checkbox-label">
+            <input type="checkbox" id="targetStudent" checked> Öğrenciler
                     </label>
                     <label class="checkbox-label">
                         <input type="checkbox" id="targetTeacher" checked> Öğretmenler
+                    </label>
+                </div>
+            </div>
+            <div class="form-group">
+                <label>Bildirim Kanalı</label>
+                <div class="checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="radio" name="channel" id="channelEmail" value="email" checked> E-posta
+                    </label>
+                    <label class="checkbox-label">
+                        <input type="radio" name="channel" id="channelSms" value="sms"> SMS
                     </label>
                 </div>
             </div>

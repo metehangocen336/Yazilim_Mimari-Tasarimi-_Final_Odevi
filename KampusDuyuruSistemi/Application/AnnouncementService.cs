@@ -11,7 +11,7 @@ namespace KampusDuyuruSistemi.Application
             _publisher = publisher;
         }
 
-        public Announcement CreateAndPublish(string type, string title, string content, string targetRole = "all")
+        public Announcement CreateAndPublish(string type, string title, string content, string targetRole = "all", string notificationChannel = "email")
         {
             var settings = ApplicationSettings.Instance;
 
@@ -19,10 +19,11 @@ namespace KampusDuyuruSistemi.Application
 
             var announcement = AnnouncementFactory.Create(type, title, content);
             announcement.TargetRole = targetRole;
+            announcement.NotificationChannel = notificationChannel;
 
-            _publisher.PublishToRole(announcement, targetRole);
+            _publisher.PublishToRole(announcement, targetRole, notificationChannel);
 
-            Logger.Instance.Log($"[{settings.AppName}] Duyuru başarıyla yayınlandı. Versiyon: {settings.Version}");
+            Logger.Instance.Log($"[{settings.AppName}] Duyuru başarıyla yayınlandı. Kanal: {notificationChannel}");
 
             return announcement;
         }

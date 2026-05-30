@@ -27,10 +27,9 @@ namespace KampusDuyuruSistemi.Application
 
             Logger.Instance.Log($"[{ApplicationSettings.Instance.AppName}] {_observers.Count} kullanıcıya bildirim gönderildi.");
         }
-
-        public void PublishToRole(Announcement announcement, string targetRole)
+        public void PublishToRole(Announcement announcement, string targetRole, string notificationChannel)
         {
-            Logger.Instance.Log($"[{ApplicationSettings.Instance.AppName}] Duyuru yayınlanıyor: {announcement.Title} → Hedef: {targetRole}");
+            Logger.Instance.Log($"[{ApplicationSettings.Instance.AppName}] Duyuru yayınlanıyor: {announcement.Title} → Hedef: {targetRole} → Kanal: {notificationChannel}");
 
             var targets = _observers.Where(o =>
             {
@@ -41,9 +40,13 @@ namespace KampusDuyuruSistemi.Application
             }).ToList();
 
             foreach (var observer in targets)
+            {
                 observer.Update(announcement);
+                var notification = NotificationFactory.Create(notificationChannel);
+                notification.Send(((User)observer).Name, announcement);
+            }
 
-            Logger.Instance.Log($"[{ApplicationSettings.Instance.AppName}] {targets.Count} kullanıcıya bildirim gönderildi.");
+            Logger.Instance.Log($"[{ApplicationSettings.Instance.AppName}] {targets.Count} kullanıcıya {notificationChannel.ToUpper()} bildirimi gönderildi.");
         }
 
         public int ObserverCount => _observers.Count;

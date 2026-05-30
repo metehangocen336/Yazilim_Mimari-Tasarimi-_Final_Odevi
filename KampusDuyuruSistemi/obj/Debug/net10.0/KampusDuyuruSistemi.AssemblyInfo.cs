@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("KampusDuyuruSistemi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+efb540a1b4e155b92890ac2e0184baea3de045e3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1f600b0864d3eebd56b3cea5d2fe266cdd8ae8af")]
 [assembly: System.Reflection.AssemblyProductAttribute("KampusDuyuruSistemi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("KampusDuyuruSistemi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

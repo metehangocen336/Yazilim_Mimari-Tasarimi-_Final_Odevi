@@ -49,7 +49,13 @@ namespace KampusDuyuruSistemi.Controllers
             if (string.IsNullOrEmpty(dto.Title) || string.IsNullOrEmpty(dto.Type))
                 return BadRequest("Başlık ve tür zorunludur.");
 
-            var announcement = _announcementService.CreateAndPublish(dto.Type, dto.Title, dto.Content, dto.TargetRole);
+            var announcement = _announcementService.CreateAndPublish(
+                dto.Type,
+                dto.Title,
+                dto.Content,
+                dto.TargetRole,
+                dto.NotificationChannel
+            );
 
             _context.Announcements.Add(announcement);
             _context.SaveChanges();
@@ -64,5 +70,6 @@ namespace KampusDuyuruSistemi.Controllers
         public string Title { get; set; } = string.Empty;
         public string Content { get; set; } = string.Empty;
         public string TargetRole { get; set; } = "all";
+        public string NotificationChannel { get; set; } = "email";
     }
 }

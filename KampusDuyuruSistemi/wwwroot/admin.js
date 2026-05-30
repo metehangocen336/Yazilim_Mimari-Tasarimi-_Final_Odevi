@@ -29,6 +29,7 @@ async function publishAnnouncement() {
     const content = document.getElementById('content').value.trim();
     const targetStudent = document.getElementById('targetStudent').checked;
     const targetTeacher = document.getElementById('targetTeacher').checked;
+    const notificationChannel = document.querySelector('input[name="channel"]:checked').value;
     const publishMsg = document.getElementById('publishMsg');
 
     publishMsg.classList.add('hidden');
@@ -52,7 +53,7 @@ async function publishAnnouncement() {
         const res = await fetch('/api/announcement', {
             method: 'POST',
             headers: authHeaders(),
-            body: JSON.stringify({ type, title, content, targetRole })
+            body: JSON.stringify({ type, title, content, targetRole, notificationChannel })
         });
 
         if (!res.ok) {
@@ -63,7 +64,7 @@ async function publishAnnouncement() {
         document.getElementById('title').value = '';
         document.getElementById('content').value = '';
 
-        publishMsg.textContent = 'Duyuru başarıyla yayınlandı!';
+        publishMsg.textContent = `Duyuru başarıyla yayınlandı! Bildirim kanalı: ${notificationChannel.toUpperCase()}`;
         publishMsg.classList.remove('hidden');
 
         setTimeout(() => publishMsg.classList.add('hidden'), 3000);
@@ -94,6 +95,9 @@ async function loadAnnouncements() {
                     ${a.title}
                     <span class="type-badge ${a.type}">${typeLabels[a.type] || a.type}</span>
                     <span class="type-badge target">${targetLabel(a.targetRole)}</span>
+                    <span class="type-badge ${a.notificationChannel === 'email' ? 'email-badge' : 'sms-badge'}">
+                        ${a.notificationChannel === 'email' ? 'E-POSTA' : 'SMS'}
+                    </span>
                 </div>
                 <div class="ann-meta">${a.content}</div>
                 <div class="ann-meta">${new Date(a.createdAt).toLocaleString('tr-TR')}</div>

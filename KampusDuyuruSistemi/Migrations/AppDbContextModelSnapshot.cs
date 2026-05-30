@@ -30,6 +30,10 @@ namespace KampusDuyuruSistemi.Migrations
                     b.Property<DateTime>("CreatedAt")
                         .HasColumnType("TEXT");
 
+                    b.Property<string>("NotificationChannel")
+                        .IsRequired()
+                        .HasColumnType("TEXT");
+
                     b.Property<string>("TargetRole")
                         .IsRequired()
                         .HasColumnType("TEXT");

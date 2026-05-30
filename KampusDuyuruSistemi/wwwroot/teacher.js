@@ -49,7 +49,10 @@ function renderLastNotification(data) {
     container.innerHTML = `
         <div class="notification-card">
             <div class="notification-badge">Son Bildirim</div>
-            <div class="notification-title">
+            <div class="notification-badge ${last.notificationChannel === 'email' ? 'email-badge' : 'sms-badge'}" style="margin-left:8px">
+                ${last.notificationChannel === 'email' ? 'E-POSTA BİLDİRİMİ' : 'SMS BİLDİRİMİ'}
+            </div>
+            <div class="notification-title" style="margin-top:10px">
                 ${last.title}
                 <span class="type-badge ${last.type}">${typeLabels[last.type] || last.type}</span>
             </div>
@@ -72,6 +75,9 @@ function renderAllAnnouncements(data) {
             <div class="ann-title">
                 ${a.title}
                 <span class="type-badge ${a.type}">${typeLabels[a.type] || a.type}</span>
+                <span class="type-badge ${a.notificationChannel === 'email' ? 'email-badge' : 'sms-badge'}">
+                    ${a.notificationChannel === 'email' ? 'E-POSTA' : 'SMS'}
+                </span>
             </div>
             <div class="ann-meta">${a.content}</div>
             <div class="ann-meta">${new Date(a.createdAt).toLocaleString('tr-TR')}</div>

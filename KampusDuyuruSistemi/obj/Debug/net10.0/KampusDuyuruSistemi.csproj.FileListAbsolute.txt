@@ -308,18 +308,13 @@ C:\Users\Lenovo\Documents\GitHub\Yazilim_Mimari-Tasarimi-_Final_Odevi\KampusDuyu
 C:\Users\Lenovo\Documents\GitHub\Yazilim_Mimari-Tasarimi-_Final_Odevi\KampusDuyuruSistemi\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
 C:\Users\Lenovo\Documents\GitHub\Yazilim_Mimari-Tasarimi-_Final_Odevi\KampusDuyuruSistemi\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
 C:\Users\Lenovo\Documents\GitHub\Yazilim_Mimari-Tasarimi-_Final_Odevi\KampusDuyuruSistemi\obj\Debug\net10.0\scopedcss\bundle\KampusDuyuruSistemi.styles.css
-C:\Users\Lenovo\Documents\GitHub\Yazilim_Mimari-Tasarimi-_Final_Odevi\KampusDuyuruSistemi\obj\Debug\net10.0\compressed\jkozg106j5-{0}-ui5aet8rkq-ui5aet8rkq.gz
-C:\Users\Lenovo\Documents\GitHub\Yazilim_Mimari-Tasarimi-_Final_Odevi\KampusDuyuruSistemi\obj\Debug\net10.0\compressed\y3qdfzocrr-{0}-r378szxmkk-r378szxmkk.gz
 C:\Users\Lenovo\Documents\GitHub\Yazilim_Mimari-Tasarimi-_Final_Odevi\KampusDuyuruSistemi\obj\Debug\net10.0\compressed\f6ech4xxr7-{0}-v68ikmkhrx-v68ikmkhrx.gz
 C:\Users\Lenovo\Documents\GitHub\Yazilim_Mimari-Tasarimi-_Final_Odevi\KampusDuyuruSistemi\obj\Debug\net10.0\compressed\3jkyq2ejpf-{0}-wz61evwgqs-wz61evwgqs.gz
 C:\Users\Lenovo\Documents\GitHub\Yazilim_Mimari-Tasarimi-_Final_Odevi\KampusDuyuruSistemi\obj\Debug\net10.0\compressed\7lvaocnk00-{0}-88h1y26471-88h1y26471.gz
 C:\Users\Lenovo\Documents\GitHub\Yazilim_Mimari-Tasarimi-_Final_Odevi\KampusDuyuruSistemi\obj\Debug\net10.0\compressed\wir37ed47j-{0}-yoch1zp0lh-yoch1zp0lh.gz
 C:\Users\Lenovo\Documents\GitHub\Yazilim_Mimari-Tasarimi-_Final_Odevi\KampusDuyuruSistemi\obj\Debug\net10.0\compressed\lsdpphaq67-{0}-e3w03vh8mv-e3w03vh8mv.gz
 C:\Users\Lenovo\Documents\GitHub\Yazilim_Mimari-Tasarimi-_Final_Odevi\KampusDuyuruSistemi\obj\Debug\net10.0\compressed\jbbjwskyrg-{0}-4ynzl6a9ai-4ynzl6a9ai.gz
-C:\Users\Lenovo\Documents\GitHub\Yazilim_Mimari-Tasarimi-_Final_Odevi\KampusDuyuruSistemi\obj\Debug\net10.0\compressed\9zy4a8ekbl-{0}-cubf8db9c4-cubf8db9c4.gz
-C:\Users\Lenovo\Documents\GitHub\Yazilim_Mimari-Tasarimi-_Final_Odevi\KampusDuyuruSistemi\obj\Debug\net10.0\compressed\jwr0ida6uf-{0}-5smagdzid7-5smagdzid7.gz
 C:\Users\Lenovo\Documents\GitHub\Yazilim_Mimari-Tasarimi-_Final_Odevi\KampusDuyuruSistemi\obj\Debug\net10.0\compressed\mt9673xoge-{0}-epjpcn8en8-epjpcn8en8.gz
-C:\Users\Lenovo\Documents\GitHub\Yazilim_Mimari-Tasarimi-_Final_Odevi\KampusDuyuruSistemi\obj\Debug\net10.0\compressed\2i8etrj7he-{0}-msx1xe06r6-msx1xe06r6.gz
 C:\Users\Lenovo\Documents\GitHub\Yazilim_Mimari-Tasarimi-_Final_Odevi\KampusDuyuruSistemi\obj\Debug\net10.0\staticwebassets.build.json
 C:\Users\Lenovo\Documents\GitHub\Yazilim_Mimari-Tasarimi-_Final_Odevi\KampusDuyuruSistemi\obj\Debug\net10.0\staticwebassets.build.json.cache
 C:\Users\Lenovo\Documents\GitHub\Yazilim_Mimari-Tasarimi-_Final_Odevi\KampusDuyuruSistemi\obj\Debug\net10.0\staticwebassets.development.json
@@ -331,3 +326,8 @@ C:\Users\Lenovo\Documents\GitHub\Yazilim_Mimari-Tasarimi-_Final_Odevi\KampusDuyu
 C:\Users\Lenovo\Documents\GitHub\Yazilim_Mimari-Tasarimi-_Final_Odevi\KampusDuyuruSistemi\obj\Debug\net10.0\KampusDuyuruSistemi.pdb
 C:\Users\Lenovo\Documents\GitHub\Yazilim_Mimari-Tasarimi-_Final_Odevi\KampusDuyuruSistemi\obj\Debug\net10.0\KampusDuyuruSistemi.genruntimeconfig.cache
 C:\Users\Lenovo\Documents\GitHub\Yazilim_Mimari-Tasarimi-_Final_Odevi\KampusDuyuruSistemi\obj\Debug\net10.0\ref\KampusDuyuruSistemi.dll
+C:\Users\Lenovo\Documents\GitHub\Yazilim_Mimari-Tasarimi-_Final_Odevi\KampusDuyuruSistemi\obj\Debug\net10.0\compressed\jkozg106j5-{0}-ntewl6ak0m-ntewl6ak0m.gz
+C:\Users\Lenovo\Documents\GitHub\Yazilim_Mimari-Tasarimi-_Final_Odevi\KampusDuyuruSistemi\obj\Debug\net10.0\compressed\y3qdfzocrr-{0}-5a1x7x5hlz-5a1x7x5hlz.gz
+C:\Users\Lenovo\Documents\GitHub\Yazilim_Mimari-Tasarimi-_Final_Odevi\KampusDuyuruSistemi\obj\Debug\net10.0\compressed\9zy4a8ekbl-{0}-psethnm81c-psethnm81c.gz
+C:\Users\Lenovo\Documents\GitHub\Yazilim_Mimari-Tasarimi-_Final_Odevi\KampusDuyuruSistemi\obj\Debug\net10.0\compressed\jwr0ida6uf-{0}-vnirsdkm98-vnirsdkm98.gz
+C:\Users\Lenovo\Documents\GitHub\Yazilim_Mimari-Tasarimi-_Final_Odevi\KampusDuyuruSistemi\obj\Debug\net10.0\compressed\2i8etrj7he-{0}-qz662oi542-qz662oi542.gz

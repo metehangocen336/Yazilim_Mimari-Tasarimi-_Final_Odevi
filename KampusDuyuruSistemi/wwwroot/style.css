@@ -475,3 +475,21 @@ button:disabled {
     flex-direction: column;
     align-items: center;
 }
+
+/* EMAIL VE SMS BADGE */
+.type-badge.email-badge {
+    background: #e8f5e9;
+    color: #2e7d32;
+}
+
+.type-badge.sms-badge {
+    background: #fff3e0;
+    color: #e65100;
+}
+
+/* RADIO BUTTON */
+.checkbox-label input[type="radio"] {
+    width: 16px;
+    height: 16px;
+    accent-color: #00897b;
+}
